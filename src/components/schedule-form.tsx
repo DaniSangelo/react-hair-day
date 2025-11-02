@@ -1,15 +1,10 @@
-import { useState } from "react";
+import React, { useState } from "react";
 import { periods } from "../periods";
 import UserSquare from "../assets/icons/UserSquare.svg?react";
 import DatePicker from "./ui/date-picker";
-import type { Appointment } from "../models/appointment";
+import type { ScheduleFormProps } from "../models/types";
 
-type AppointmentProps = {
-    onAddAppointment: (appointment: Appointment) => void;
-    appointments: Appointment[];
-}
-
-const ScheduleForm = ({ onAddAppointment, appointments }: AppointmentProps) => {
+const ScheduleForm = ({ onAddAppointment, appointments }: ScheduleFormProps): React.ReactElement => {
     const [selectedHour, setSelectedHour] = useState<string | null>(null);
     const [selectedDate, setSelectedDate] = useState<string | null>(null);
     const [clientName, setClientName] = useState<string>("");

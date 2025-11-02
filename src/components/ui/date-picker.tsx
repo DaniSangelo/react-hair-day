@@ -1,4 +1,4 @@
-import { useState } from "react";
+import React, { useState } from "react";
 import { DayPicker, getDefaultClassNames } from "react-day-picker";
 import { ptBR } from "react-day-picker/locale";
 import "react-day-picker/dist/style.css";
@@ -9,13 +9,9 @@ import "dayjs/locale/pt-br";
 
 dayjs.locale("pt-br");
 
-type Props = {
-    selectedDate: string | null;
-    onSelectedDate: (date: string) => void;
-    align: "left" | "right";
-}
+import type { DatePickerProps } from "../../models/types";
 
-const DatePicker = ({ selectedDate, onSelectedDate, align = 'left' }: Props) => {
+const DatePicker = ({ selectedDate, onSelectedDate, align = 'left' }: DatePickerProps): React.ReactElement => {
     const [isOpen, setIsOpen] = useState(false)
 
     function handleOpenDatePicker() {

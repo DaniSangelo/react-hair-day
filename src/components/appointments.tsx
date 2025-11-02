@@ -1,18 +1,15 @@
+import React from "react";
 import { periods } from "../periods";
 import SunHorizon from "../assets/icons/SunHorizon.svg?react";
 import CloudSun from "../assets/icons/CloudSun.svg?react";
 import MoonStars from "../assets/icons/MoonStars.svg?react";
 import Trash from "../assets/icons/Trash.svg?react";
-import type { Appointment } from "../models/appointment";
+
+import { JSX, useState } from "react";
 import DataPicker from "./ui/date-picker";
-import { useState } from "react";
+import type { AppointmentsProps } from "../models/types";
 
-type AppointmentProps = {
-    appointments: Appointment[];
-    onDeleteAppointment: (id: string) => void;
-}
-
-const Appointments = ({ appointments, onDeleteAppointment }: AppointmentProps) => {
+const Appointments = ({ appointments, onDeleteAppointment }: AppointmentsProps): React.ReactElement => {
   const [selectedDate, setSelectedDate] = useState<string | null>(null);
 
   function handleSetSelectedDate(date: string) {
