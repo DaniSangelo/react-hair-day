@@ -1,3 +1,4 @@
+import Appointments from "./components/appointments";
 import ScheduleForm from "./components/schedule-form"
 import useAppointments from "./hooks/useAppointments"
 
@@ -5,6 +6,7 @@ function App() {
   const {
     appointments,
     handleAddAppointment,
+    handleDeleteAppointment,
   } = useAppointments();
 
   return (
@@ -16,7 +18,7 @@ function App() {
         />
       </div>
       <div>
-        <h1> Sua agenda </h1>
+        <Appointments appointments={appointments} onDeleteAppointment={handleDeleteAppointment} />
       </div>
     </div>
   )
