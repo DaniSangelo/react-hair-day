@@ -1,1 +1,50 @@
 @import "tailwindcss";
+
+:root {
+  /* Reset Tailwind colors */
+  --color-primary: initial;
+  --color-secondary: initial;
+  --color-accent: initial;
+  --color-background: initial;
+  --color-text: initial;
+
+  --font-primary: 'Catamaran', sans-serif;
+
+  --yellow-light: #DBC170;
+  --yellow: #B8952E;
+  --yellow-dark: #846F2E;
+
+  --gray-100: #F5F4F5;
+  --gray-200: #B2AFB6;
+  --gray-300: #98959D;
+  --gray-400: #7A767F;
+  --gray-500: #3E3C41;
+  --gray-600: #2E2C30;
+  --gray-700: #232225;
+  --gray-800: #19181B;
+  --gray-900: #050505;
+
+  --title-lg-size: 32px;
+  --title-lg-line: 24px;
+  --title-lg-weight: bold;
+
+  --title-md-size: 16px;
+  --title-md-line: 24px;
+  --title-md-weight: bold;
+
+  --title-sm-size: 14px;
+  --title-sm-line: 20px;
+  --title-sm-weight: bold;
+
+  --text-md-size: 16px;
+  --text-md-line: 24px;
+  --text-md-weight: 400;
+
+  --text-sm-size: 14px;
+  --text-sm-line: 20px;
+  --text-sm-weight: 400;
+
+  background-color: var(--gray-900);
+  color: var(--gray-100);
+  font-family: var(--font-primary);
+}
