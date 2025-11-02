@@ -15,7 +15,7 @@ type Props = {
     align: "left" | "right";
 }
 
-const DataPicker = ({ selectedDate, onSelectedDate, align = 'left' }: Props) => {
+const DatePicker = ({ selectedDate, onSelectedDate, align = 'left' }: Props) => {
     const [isOpen, setIsOpen] = useState(false)
 
     function handleOpenDatePicker() {
@@ -133,4 +133,4 @@ const DataPicker = ({ selectedDate, onSelectedDate, align = 'left' }: Props) => 
     );
 }
 
-export default DataPicker;
+export default DatePicker;
